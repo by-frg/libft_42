@@ -1,0 +1,34 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strrchr.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: fdos-rei <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/04/17 13:15:28 by fdos-rei          #+#    #+#             */
+/*   Updated: 2026/04/17 13:15:30 by fdos-rei         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+char	*ft_strrchr(const char *s, int c)
+{
+	unsigned char	ch;
+	size_t			i;
+	char			*last;
+
+	ch = (unsigned char)c;
+	i = 0;
+	last = NULL;
+
+	while (s[i])
+	{
+		if(s[i] == ch)
+			last = (char *)&s[i];
+		i++;
+	}
+	if (ch == '\0')
+		last = (char *)&s[i];
+	return (last);
+}
