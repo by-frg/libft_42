@@ -24,9 +24,9 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	i = lendst;
 	j = 0;
 	if (size == 0)
-		return(lensrc);
+		return (lensrc);
 	if (size <= lendst)
-		return(size + lensrc);
+		return (size + lensrc);
 	while (src[j] && (i < size - 1))
 	{
 		dst[i] = src[j];
@@ -34,6 +34,5 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 		j++;
 	}
 	dst[i] = '\0';
-	return(lendst + lensrc);
+	return (lendst + lensrc);
 }
-

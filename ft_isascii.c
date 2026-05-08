@@ -14,8 +14,23 @@
 
 int	ft_isascii(int c)
 {
-	if(c >= 0 && c < 128)
+	if (c >= 0 && c < 128)
 		return (1);
 	else
-		return(0);
+		return (0);
 }
+/* #include <stdio.h>
+#include <ctype.h>
+
+int main(void){
+    int tests[] = {'a', 'z', 'A', 'Z', ' ', '0', 0, -2, 200};
+    char *labels[] = {"a", "z", "A","Z", "space", "0", "nul", "-2", "200" };
+    int i = 0;
+    int n = 9;
+
+    while(i < n){
+        printf("%s -> %d (og: %d)\n", labels[i], ft_isascii(tests[i]), isascii(tests[i]));
+        i++;
+    }
+    return(0);
+} */

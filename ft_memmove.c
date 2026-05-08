@@ -19,8 +19,7 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
 	size_t		i;
 
 	d = (char *)dst;
-	s = (const char*)src;
-
+	s = (const char *)src;
 	if (dst <= src)
 		ft_memcpy(d, s, len);
 	else

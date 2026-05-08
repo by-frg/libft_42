@@ -18,14 +18,13 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	unsigned char	ch;
 	size_t			i;
 
-	sc = (unsigned char*)s;
+	sc = (unsigned char *)s;
 	ch = (unsigned char)c;
 	i = 0;
-
 	while (i < n)
 	{
 		if (sc[i] == ch)
-			return((void *)&sc[i]);
+			return ((void *)&sc[i]);
 		i++;
 	}
 	return (NULL);

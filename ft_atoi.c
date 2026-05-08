@@ -34,5 +34,21 @@ int	ft_atoi(const char *nptr)
 		num = num * 10 + (nptr[i] - '0');
 		i++;
 	}
-	return(num * sinal);
+	return (num * sinal);
 }
+/* #include <stdio.h>
+
+int main(void)
+{
+	printf("-1234: %d\n",ft_atoi(" -1234ab567"));
+    printf("1234: %d\n",ft_atoi(" +1234ab567"));
+    printf("1234: %d\n",ft_atoi(" 1234ab567"));
+	printf("42: %d\n",ft_atoi("42"));
+	printf("-42: %d\n",ft_atoi("-42"));
+	printf("42: %d\n",ft_atoi("  42"));
+	printf("0: %d\n",ft_atoi("abc"));
+	printf("0: %d\n",ft_atoi(""));
+	printf("INT_MAX: %d\n",ft_atoi("2147483647"));
+	printf("INT MIN: %d\n",ft_atoi("-2147483648"));
+	return(0);
+} */

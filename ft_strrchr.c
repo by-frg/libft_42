@@ -21,10 +21,9 @@ char	*ft_strrchr(const char *s, int c)
 	ch = (unsigned char)c;
 	i = 0;
 	last = NULL;
-
 	while (s[i])
 	{
-		if(s[i] == ch)
+		if (s[i] == ch)
 			last = (char *)&s[i];
 		i++;
 	}
