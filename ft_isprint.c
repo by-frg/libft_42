@@ -29,7 +29,8 @@ int main(void){
     int n = 9;
 
     while(i < n){
-        printf("%s -> %d (og: %d)\n", labels[i], ft_isprint(tests[i]), isprint(tests[i]));
+        printf("%s -> %d (og: %d)\n", labels[i], 
+            ft_isprint(tests[i]), isprint(tests[i]));
         i++;
     }
     return(0);

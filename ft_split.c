@@ -102,7 +102,7 @@ char	**ft_split(char const *s, char c)
 	else
 		return (array);
 }
-#include <stdio.h>
+/* #include <stdio.h>
 int main ()
 {
 	char **result;
@@ -117,4 +117,4 @@ int main ()
 	}
 	free(result);
 	return (0);
-}
+} */
