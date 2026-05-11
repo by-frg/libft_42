@@ -37,3 +37,27 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	subs[i] = '\0';
 	return (subs);
 }
+/* #include <stdio.h>
+
+int main ()
+{
+    char *str = "Hello World";
+    char *empty = "";
+    char *sub1 = ft_substr(str, 0, 11); // copia completa
+    char *sub2 = ft_substr(str, 11, 11); // start > len str
+    char *sub3 = ft_substr(str, 2, 0); // len = 0
+    char *sub4 = ft_substr(str, 6, 5); // subsstring
+    char *sub5 = ft_substr(empty, 2, 5); // string vazia
+
+    printf("cópia completa: %s -> %s\n", str, sub1);
+    printf("start > len str: %s -> %s\n", str, sub2);
+    printf("len = 0: %s -> %s\n", str, sub3);
+    printf("subsstring: %s -> %s\n", str, sub4);
+    printf("string vazia: %s -> %s\n", str, sub5);
+    free(sub1);
+    free(sub2);
+    free(sub3);
+    free(sub4);
+    free(sub5);
+    return(0);
+} */

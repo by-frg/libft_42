@@ -31,16 +31,16 @@ int main ()
 	t_list	*node1;
 	t_list	*node2;
 
-	lst = ft_lstnew(NULL);
+	lst = NULL;
 	node1 = ft_lstnew("primeiro");
 	ft_lstadd_back(&lst, node1);
+	printf("--- TEST 1\n--- Add node 1 to null lst\n");
 	printf("elemento 1: %s\n", (char *)lst->content);
-	printf("elemento 2: %s\n", (char *)lst->next->content);
-	node2 = ft_lstnew("primeirissimo");
+	node2 = ft_lstnew("segundo");
 	ft_lstadd_back(&lst, node2);
-	printf("%s\n", (char *)lst->content); 
-    printf("%s\n", (char *)lst->next->content); 
+	printf("--- TEST 1\n--- Add node 2 to lst\n");
+	printf("elemento 1:%s\n", (char *)lst->content); 
+    printf("elemento 2:%s\n", (char *)lst->next->content); 
     free(node1);
     free(node2);
-    free(lst);
 } */

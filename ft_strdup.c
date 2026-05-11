@@ -31,3 +31,18 @@ char	*ft_strdup(const char *s1)
 	dup[i] = '\0';
 	return (dup);
 }
+/* #include <stdio.h>
+
+int main()
+{
+	char *s1 = "Hello World";
+	char *s2 = "";
+	char *dup;
+
+	dup = ft_strdup(s1);
+	printf("%s -> %s\n", s1, dup);
+	free(dup);
+	dup = ft_strdup(s2);
+	printf("%s -> %s\n", s2, dup);
+	free(dup);
+} */

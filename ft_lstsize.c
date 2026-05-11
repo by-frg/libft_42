@@ -24,3 +24,16 @@ int	ft_lstsize(t_list *lst)
 	}
 	return (count);
 }
+/* #include <stdio.h>
+int main()
+{
+	t_list *lst;
+	char *c = "c";
+	int n;
+
+	lst = ft_lstnew(c);
+	printf("%s\n", (char *)lst->content);
+	n = ft_lstsize(lst);
+	printf("List size: %d\n", n);
+	free(lst);
+} */

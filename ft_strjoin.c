@@ -38,3 +38,26 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	sjoin[i1 + i2] = '\0';
 	return (sjoin);
 }
+/* #include <stdio.h>
+
+int main ()
+{
+    char *str1 = "Hello";
+    char *str2 = "World";
+    char *str3 = "";
+    char *str4 = "";
+    char *cat1 = ft_strjoin(str1, str2);
+    char *cat2 = ft_strjoin(str1, str3);
+    char *cat3 = ft_strjoin(str3, str2);
+    char *cat4 = ft_strjoin(str3, str4);
+
+    printf("Hello + World: %s\n", cat1);
+    printf("Hello + : %s\n", cat2);
+    printf(" + World: %s\n", cat3);
+    printf(" + : %s\n", cat4);
+    free(cat1);
+    free(cat2);
+    free(cat3);
+    free(cat4);
+    return(0);
+} */

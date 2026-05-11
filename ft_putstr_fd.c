@@ -22,3 +22,14 @@ void	ft_putstr_fd(char *s, int fd)
 	while (s[i])
 		ft_putchar_fd(s[i++], fd);
 }
+/* int main(void)
+{
+	char *s;
+
+	s = "Hello";
+    // fd = 1 (stdout)
+    ft_putstr_fd(s, 1);
+    // fd = 2 (stderr)
+    ft_putstr_fd(s, 2);
+    return (0);
+} */

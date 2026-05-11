@@ -22,3 +22,18 @@ t_list	*ft_lstlast(t_list *lst)
 	}
 	return (lst);
 }
+/* #include <stdio.h>
+int main ()
+{
+	t_list	*lst;
+	t_list	*last;
+
+	lst = ft_lstnew("primeiro");
+	lst -> next = ft_lstnew("segundo");
+	printf("LST: %s -> %s\n", (char *)lst->content, (char *)lst->next->content); 
+    last = ft_lstlast(lst);
+	printf("Last: %s\n", (char *)last->content); 
+    free(lst->next);
+    free(lst);
+	return (0);
+} */

@@ -35,3 +35,36 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	}
 	return (newlst);
 }
+/* #include <stdio.h>
+
+void	*f(void *content)
+{
+	char	*new;
+
+	new = malloc(sizeof(char));
+	*new = *(char *)content + 1;
+	return (new);
+}
+
+void	del(void *content)
+{
+	free(content);
+}
+
+int	main(void)
+{
+	t_list	*lst;
+	t_list	*newlst;
+
+	lst = ft_lstnew("primeiro");
+	lst->next = ft_lstnew("segundo");
+	printf("LST: %s -> %s\n", (char *)lst->content, 
+		(char *)lst->next->content);
+	newlst = ft_lstmap(lst, f, del);
+	printf("NEWLST: %c -> %c\n", *(char *)newlst->content, 
+		*(char *)newlst->next->content);
+	ft_lstclear(&newlst, del);
+	free(lst->next);
+	free(lst);
+	return (0);
+} */

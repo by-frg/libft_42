@@ -31,3 +31,23 @@ char	*ft_strrchr(const char *s, int c)
 		last = (char *)&s[i];
 	return (last);
 }
+/* #include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+
+	printf("=== TESTE 1 ===\n");
+	printf("FT: %s\n", ft_strrchr("Hello World", 'o'));
+	printf("OG: %s\n", strrchr("Hello World", 'o'));
+
+	printf("=== TESTE 2 ===\n");
+	printf("FT: %s\n", ft_strrchr("Hello World", '\0'));
+	printf("OG: %s\n", strrchr("Hello World", '\0'));
+
+	printf("=== TESTE 3 ===\n");
+	printf("FT: %s\n", ft_strrchr("abc", 1024));
+	printf("OG: %s\n", strrchr("abc", 1024));
+ 
+	return(0);
+} */

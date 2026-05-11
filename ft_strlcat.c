@@ -36,3 +36,14 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst[i] = '\0';
 	return (lendst + lensrc);
 }
+/* #include <stdio.h>
+int main ()
+{
+	char dest1[50] = "Hello";
+    char dest2[50] = "Hello";
+    char dest3[50] = "Hello";
+	char src[] = "World";
+	printf("DEST: %s | return: %zu\n", dest1,ft_strlcat(dest1, src, 50));
+    printf("DEST: %s | return: %zu\n", dest2,ft_strlcat(dest2, src, 0));
+    printf("DEST: %s | return: %zu\n", dest3,ft_strlcat(dest3, src, 9));
+} */

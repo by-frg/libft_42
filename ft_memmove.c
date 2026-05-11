@@ -33,3 +33,17 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
 	}
 	return (dst);
 }
+/* #include <stdio.h>
+
+int main(void)
+{
+    char src1[11] = "Hello World";
+    char dst1[6];
+    size_t  n1 = 5;
+
+	ft_memmove(dst1, src1, n1);
+	printf("%s\n", dst1);
+	ft_memmove(src1 + 2, src1, n1);
+	printf("%s\n", src1);
+	return(0);
+} */

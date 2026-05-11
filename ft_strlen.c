@@ -21,3 +21,19 @@ size_t	ft_strlen(const char *s)
 		i++;
 	return (i);
 }
+/* #include <stdio.h>
+#include <string.h>
+
+int main(void){
+    char* tests[] = {"a", "", "hello", "hello world"};
+    char *labels[] = {"a", "", "hello","hello world"};
+    int i = 0;
+    int n = 4;
+
+    while(i < n){
+        printf("%s -> %zu (og: %lu)\n", labels[i], 
+			ft_strlen(tests[i]), strlen(tests[i]));
+        i++;
+    }
+    return(0);
+} */

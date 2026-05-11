@@ -19,3 +19,27 @@ void	ft_lstdelone(t_list *lst, void (*del)(void*))
 	del(lst->content);
 	free(lst);
 }
+/* #include <stdio.h>
+void del(void *content)
+{
+	free(content);
+}
+
+int main()
+{
+t_list *lst = NULL;
+t_list *node1 = ft_lstnew(ft_strdup("primeiro"));
+t_list *node2 = ft_lstnew(ft_strdup("segundo"));
+
+ft_lstadd_front(&lst, node2);
+ft_lstadd_front(&lst, node1);
+t_list *next = lst->next;
+printf("---TEST1 : added nodes to lst ---\n");
+printf("LST -> %s -> %s\n", (char *)lst->content, (char *)lst->next->content);
+ft_lstdelone(node1, del);
+lst = next;
+printf("---TEST2 : deleted node 1 ---\n");
+printf("LST -> %s\n", (char *)lst->content);
+ft_lstdelone(node2, del);
+return (0);
+} */

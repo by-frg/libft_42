@@ -29,3 +29,18 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	}
 	return (NULL);
 }
+/* #include <stdio.h>
+
+int main(void)
+{
+    char *src1 = "Hello World";
+	char *ptr;
+    size_t  n1 = 12;
+	int c = 'o';
+
+	printf("%s\n", src1);
+	ptr = ft_memchr(src1, c, n1);
+	printf("%p\n", ptr);
+	printf("%c\n", *ptr);
+	return (0);
+} */

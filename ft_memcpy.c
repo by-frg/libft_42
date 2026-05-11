@@ -30,3 +30,18 @@ void	*ft_memcpy(void *dst, const void *src, size_t n)
 	}
 	return (dst);
 }
+/* #include <stdio.h>
+
+int main(void)
+{
+    char *src1 = "Hello World";
+    char dst1[6];
+    size_t  n1 = 5;
+
+	printf("=== TESTE 1 ===\n");
+	printf("SRC: %s\n", src1);
+	ft_memcpy(dst1, src1, n1);
+	dst1[5] = '\0';
+	printf("ft_memcpy n=5: %s\n", dst1);
+	return (0);
+} */

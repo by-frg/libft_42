@@ -63,16 +63,19 @@ int main(void)
 {
     char *test1 = ft_itoa(0);
     char *test2 = ft_itoa(-1);
-    char *test3 = ft_itoa(2147483647);
-    char *test4 = ft_itoa(-2147483648);
+    char *test3 = ft_itoa(42);
+    char *test4 = ft_itoa(2147483647);
+    char *test5 = ft_itoa(-2147483648);
 
 	printf("0: %s\n",test1);
     printf("-1: %s\n",test2);
-    printf("2147483647: %s\n",test3);
-    printf("-2147483648: %s\n",test4);
+    printf("42: %s\n",test3);
+    printf("2147483647: %s\n",test4);
+    printf("-2147483648: %s\n",test5);
     free(test1);
     free(test2);
     free(test3);
     free(test4);
+    free(test5);
 	return(0);
 } */

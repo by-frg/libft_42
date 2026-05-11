@@ -29,3 +29,27 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 		return (0);
 	return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 }
+/* #include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+
+	printf("=== TESTE 1 ===\n");
+	printf("FT: %d\n", ft_strncmp("Hello World", "Hello World", 12));
+	printf("OG: %d\n", strncmp("Hello World", "Hello World", 12));
+
+	printf("=== TESTE 2 ===\n");
+	printf("FT: %d\n", ft_strncmp("Hello World", "Hello", 6));
+	printf("OG: %d\n", strncmp("Hello World", "Hello", 6));
+
+	printf("=== TESTE 3 ===\n");
+	printf("FT: %d\n", ft_strncmp("Hello World", "z", 12));
+	printf("OG: %d\n", strncmp("Hello World", "z", 12));
+
+	printf("=== TESTE 4 ===\n");
+	printf("FT: %d\n", ft_strncmp("CDE", "CD", 2));
+	printf("OG: %d\n", strncmp("CDE", "CD", 2));
+ 
+	return(0);
+} */

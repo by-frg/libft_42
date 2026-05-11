@@ -27,3 +27,14 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	dst[i] = '\0';
 	return (ft_strlen(src));
 }
+/* #include <stdio.h>
+int main()
+{
+    char *s = "Hello";
+    char d[6];
+
+    ft_strlcpy(d, s, 6);
+    printf("%s -> %s\n", s, d);
+    printf("%zu\n", ft_strlcpy(d, s, 6));
+    return (0);
+} */

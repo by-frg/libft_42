@@ -25,3 +25,30 @@ void	*ft_memset(void *b, int c, size_t len)
 	}
 	return (b);
 }
+/* #include <stdio.h>
+#include <string.h>
+
+int main(void){
+    char buffer[11];
+    buffer[10] = '\0';
+
+    printf("=== TESTE 1 ===\n");
+    memset(buffer, 'A', 10);
+    printf("Antes: %s\n", buffer);
+    ft_memset(buffer, 'B', 10);
+    printf("Depois FT(buffer, B, 10): %s\n", buffer);
+    memset(buffer, 'C', 10);
+    printf("Depois OG(buffer, C, 10): %s\n", buffer);
+
+    printf("\n=== TESTE 2 Len = 0 ===\n");
+    memset(buffer, 'A', 10);
+    printf("Antes: %s\n", buffer);
+    ft_memset(buffer, 'B', 0);
+    printf("Depois FT: %s\n", buffer);
+
+    printf("\n=== TESTE 3 b=NULL, len=0 ===\n");
+    ft_memset(NULL, 'B', 0);
+    printf("FT: %s\n", buffer);
+
+    return(0);
+} */

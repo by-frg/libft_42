@@ -29,3 +29,18 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	}
 	return (0);
 }
+/* #include <stdio.h>
+
+int main(void)
+{
+    char *src1 = "Hello World";
+	char *src2 = "Hello World";
+	char *src3 = "Hello";
+    size_t  n1 = 11;
+	size_t  n2 = 5;
+
+	printf("%d\n", ft_memcmp(src1, src2, n1));
+	printf("%d\n", ft_memcmp(src1, src3, n1));
+	printf("%d\n", ft_memcmp(src1, src3, n2));
+	return (0);
+} */
